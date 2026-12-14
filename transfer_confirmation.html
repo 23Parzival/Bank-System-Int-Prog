@@ -1,0 +1,94 @@
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Transfer Confirmation - Bank</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/transfer.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="scripts/common.js"></script>
+  <script src="scripts/transfer_confirmation.js"></script>
+</head>
+
+<body>
+  <header class="topbar">
+    <h1>Bank</h1>
+    <span id="username"></span>
+  </header>
+
+  <main class="container">
+    <p id="message" class="message" hidden></p>
+
+    <div id="confirmation" hidden>
+
+      <section class="card success">
+        <div class="checkmark">&#10003;</div>
+        <h2>Transfer Successful!</h2>
+        <p>Your funds have been transferred successfully.</p>
+      </section>
+
+      <section class="card">
+        <h3>Transfer Details</h3>
+        <table class="details">
+          <tr>
+            <th>Amount</th>
+            <td id="transferAmount"></td>
+          </tr>
+          <tr>
+            <th>Transfer Date</th>
+            <td id="transferDate"></td>
+          </tr>
+          <tr>
+            <th>Confirmation Code</th>
+            <td id="confirmationCode"></td>
+          </tr>
+        </table>
+      </section>
+
+      <div class="two-columns">
+        <section class="card">
+          <h3>From Account</h3>
+          <table class="details">
+            <tr>
+              <th>Account Number</th>
+              <td id="fromNumber"></td>
+            </tr>
+            <tr>
+              <th>Account Type</th>
+              <td id="fromType"></td>
+            </tr>
+            <tr>
+              <th>New Balance</th>
+              <td id="fromBalance"></td>
+            </tr>
+          </table>
+        </section>
+
+        <section class="card">
+          <h3>To Account</h3>
+          <table class="details">
+            <tr>
+              <th>Account Number</th>
+              <td id="toNumber"></td>
+            </tr>
+            <tr>
+              <th>Account Type</th>
+              <td id="toType"></td>
+            </tr>
+            <tr>
+              <th>New Balance</th>
+              <td id="toBalance"></td>
+            </tr>
+          </table>
+        </section>
+      </div>
+
+      <div class="links">
+        <a class="button" href="profile.html">Done</a>
+      </div>
+
+    </div>
+  </main>
+</body>
+
+</html>

@@ -1,0 +1,69 @@
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Account Details - Bank</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="scripts/common.js"></script>
+  <script src="scripts/account_details.js"></script>
+</head>
+
+<body>
+  <header class="topbar">
+    <h1>Bank</h1>
+    <span id="username"></span>
+  </header>
+
+  <main class="container">
+    <div class="links">
+      <a href="profile.html">&larr; Back to Profile</a>
+      <a id="transferLink" class="button" href="transfer.html">Make a Transfer</a>
+    </div>
+
+    <p id="message" class="message" hidden></p>
+
+    <section class="card" id="accountInfo" hidden>
+      <div>
+        <h2 id="accountType"></h2>
+        <p>Account ID: <strong id="accountId"></strong></p>
+      </div>
+      <div class="balance">
+        <span>Current Balance</span>
+        <strong id="accountBalance"></strong>
+      </div>
+    </section>
+
+    <section class="card" id="transactionSection" hidden>
+      <h2>Transaction History</h2>
+
+      <div class="filter">
+        <label>Start date <input type="date" id="startDate"></label>
+        <label>End date <input type="date" id="endDate"></label>
+        <button id="filterBtn">Filter</button>
+        <button id="resetBtn" class="secondary">Reset</button>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Description</th>
+            <th>Type</th>
+            <th class="num">Amount</th>
+            <th class="num">Balance</th>
+          </tr>
+        </thead>
+        <tbody id="transactionBody"></tbody>
+      </table>
+
+      <div class="table-footer">
+        <p id="count" class="count"></p>
+        <div id="pagination" class="pagination"></div>
+      </div>
+
+    </section>
+  </main>
+</body>
+
+</html>
